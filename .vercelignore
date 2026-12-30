@@ -1,0 +1,4 @@
+api/*.test.ts
+**/*.test.ts
+docs/
+integrations/
