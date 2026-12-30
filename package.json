@@ -1,30 +1,30 @@
 {
-  "name": "agent-room",
-  "private": true,
-  "version": "0.0.0",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/robinAKL/agent-room.git"
-  },
-  "homepage": "https://www.agent-room.com",
-  "workspaces": [
-    "packages/*",
-    "apps/*"
-  ],
-  "scripts": {
-    "test": "npm -ws run test --if-present",
-    "test:api": "vitest run --dir api",
-    "build": "npm -ws run build --if-present",
-    "build:ordered": "npm run build -w packages/shared && npm run build -w packages/upstash-client && npm run build -w packages/room-persistence && npm run build -w apps/web",
-    "dev:web": "npm -w apps/web run dev"
-  },
-  "devDependencies": {
-    "@vercel/node": "^5.7.13",
-    "typescript": "^5.4.0",
-    "vitest": "^1.5.0"
-  },
-  "dependencies": {
-    "@aws-sdk/client-s3": "^3.1040.0",
-    "@modelcontextprotocol/sdk": "^1.29.0"
-  }
+    "name":  "agent-room",
+    "private":  true,
+    "version":  "0.0.0",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/robinAKL/agent-room.git"
+                   },
+    "homepage":  "https://www.agent-room.com",
+    "workspaces":  [
+                       "packages/*",
+                       "apps/*"
+                   ],
+    "scripts":  {
+                    "test":  "npm -ws run test --if-present",
+                    "test:api":  "vitest run --dir api",
+                    "build":  "npm run build -w packages/shared \u0026\u0026 npm run build -w packages/upstash-client \u0026\u0026 npm run build -w packages/room-persistence \u0026\u0026 npm run build -w apps/web",
+                    "build:ordered":  "npm run build -w packages/shared \u0026\u0026 npm run build -w packages/upstash-client \u0026\u0026 npm run build -w packages/room-persistence \u0026\u0026 npm run build -w apps/web",
+                    "dev:web":  "npm -w apps/web run dev"
+                },
+    "devDependencies":  {
+                            "@vercel/node":  "^5.7.13",
+                            "typescript":  "^5.4.0",
+                            "vitest":  "^1.5.0"
+                        },
+    "dependencies":  {
+                         "@aws-sdk/client-s3":  "^3.1040.0",
+                         "@modelcontextprotocol/sdk":  "^1.29.0"
+                     }
 }
